@@ -5,6 +5,8 @@ const werke = defineCollection({
   loader: glob({ pattern: "**/*.md", base: "./src/content/werke" }),
   schema: z.object({
     titel: z.string(),
+    // kleinere Zeile unter dem Werktitel
+    untertitel: z.string().optional(),
     datum: z.coerce.date(),
     bild: z.string().optional(),
     serie: z.string().optional(),
