@@ -543,3 +543,26 @@ a:hover .pfeil-zeig, a:focus-visible .pfeil-zeig { animation: pfeil-zeig 1.2s ea
 /* Instrument Serif läuft schmaler als Cormorant: Abschnittsüberschriften etwas größer (2026-10-16) */
 .werk-text h2,
 .journal-text h2 { font-size: 1.75rem; line-height: 1.2; }
+
+
+/* ─── Galerie im Werktext (2026-11-27, Mephisto) ───
+ * Für Ausstellungsfotos, die keine NFT-Originale sind: größer als die
+ * w-32-Vorschauen, ungeschnitten, Unterschrift darunter. Außerhalb der
+ * Tailwind-Layer, damit es [&_img]:w-32 schlägt. */
+.werk-text .galerie {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.75rem 1.25rem;
+  margin: 2rem 0 2.5rem;
+  align-items: start;
+}
+@media (min-width: 640px) {
+  .werk-text .galerie { grid-template-columns: repeat(3, 1fr); }
+}
+.werk-text .galerie figure { margin: 0; }
+.werk-text .galerie img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  margin: 0 0 0.6rem;
+}

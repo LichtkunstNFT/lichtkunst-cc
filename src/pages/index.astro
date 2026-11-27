@@ -9,7 +9,9 @@ const werke = (await getCollection("werke", ({ data }) => !data.ausblenden))
   .sort((a, b) => b.data.datum.valueOf() - a.data.datum.valueOf());
 
 const aktuellesWerk = werke[0];
-const weitereWerke = werke.slice(1, 4);
+// Weitere Werke: zuerst die mit „startseite: true“, dann die neuesten, zusammen vier.
+const angeheftet = werke.slice(1).filter((w) => w.data.startseite);
+const weitereWerke = [...angeheftet, ...werke.slice(1).filter((w) => !w.data.startseite)].slice(0, Math.max(4, angeheftet.length));
 
 const blogEintraege = (await getCollection("blog", ({ data }) => !data.ausblenden))
   .sort((a, b) => b.data.datum.valueOf() - a.data.datum.valueOf())
@@ -131,7 +133,7 @@ const zitate = [
             <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-muted-foreground)]/80 mt-16 mb-6 text-center" data-abschnitt="Weitere Werke">
               Weitere Werke
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 max-w-4xl mx-auto">
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
               {weitereWerke.map((werk) => (
                 <a href={`/werke/${werk.id}`} class="block group max-w-[10rem] mx-auto">
                   {werk.data.bild && (

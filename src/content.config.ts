@@ -10,6 +10,8 @@ const werke = defineCollection({
     serie: z.string().optional(),
     beschreibung_kurz: z.string().optional(),
     getgems_url: z.string().url().optional(),
+    // true: erscheint auf der Startseite unter „Weitere Werke“, auch wenn es älter ist
+    startseite: z.boolean().default(false),
     tags: z.array(z.string()).optional(),
     ausblenden: z.boolean().default(false),
     // Blendet die Kommentar-Sektion auf der Werk-Detail-Seite ein
