@@ -9,9 +9,11 @@ const werke = (await getCollection("werke", ({ data }) => !data.ausblenden))
   .sort((a, b) => b.data.datum.valueOf() - a.data.datum.valueOf());
 
 const aktuellesWerk = werke[0];
-// Weitere Werke: zuerst die mit „startseite: true“, dann die neuesten, zusammen vier.
+// Weitere Werke: die drei neuesten plus alle mit „startseite: true“,
+// zusammen chronologisch absteigend – das älteste Werk steht zuletzt (2026-11-28).
 const angeheftet = werke.slice(1).filter((w) => w.data.startseite);
-const weitereWerke = [...angeheftet, ...werke.slice(1).filter((w) => !w.data.startseite)].slice(0, Math.max(4, angeheftet.length));
+const weitereWerke = [...werke.slice(1).filter((w) => !w.data.startseite).slice(0, 3), ...angeheftet]
+  .sort((a, b) => b.data.datum.valueOf() - a.data.datum.valueOf());
 
 const blogEintraege = (await getCollection("blog", ({ data }) => !data.ausblenden))
   .sort((a, b) => b.data.datum.valueOf() - a.data.datum.valueOf())
@@ -133,9 +135,9 @@ const zitate = [
             <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-muted-foreground)]/80 mt-16 mb-6 text-center" data-abschnitt="Weitere Werke">
               Weitere Werke
             </div>
-            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-5xl mx-auto">
+            <div class="flex flex-wrap justify-center gap-6 md:gap-8 max-w-5xl mx-auto">
               {weitereWerke.map((werk) => (
-                <a href={`/werke/${werk.id}`} class="block group max-w-[10rem] mx-auto">
+                <a href={`/werke/${werk.id}`} class="block group w-[10rem]">
                   {werk.data.bild && (
                     <div class="overflow-hidden rounded-sm border border-[var(--color-border)] group-hover:glow-amber-sm transition-shadow duration-500 mb-3 aspect-square bg-[var(--color-card)]">
                       <img

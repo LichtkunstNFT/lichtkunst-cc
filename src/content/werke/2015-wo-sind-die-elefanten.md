@@ -13,6 +13,7 @@ tags:
   - geometrie
   - "2015"
 ausblenden: false
+startseite: true
 ---
 
 Vom 20. Juni bis 9. Juli 2015 zeigte der Verein Hallescher Künstler im
