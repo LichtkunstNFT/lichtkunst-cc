@@ -580,7 +580,8 @@ a:hover .pfeil-zeig, a:focus-visible .pfeil-zeig { animation: pfeil-zeig 1.2s ea
   width: 100%; max-width: 15rem; height: auto; object-fit: contain;
   margin: 0 auto;
 }
-.werk-text .tafel .faust-zitat {
+.werk-text .tafel .faust-zitat,
+.werk-text .tafel .zitat {
   border: 0; padding: 0; margin: 0 0 0.9rem;
   font-family: var(--font-display); font-style: normal;
   font-size: 1.55rem; line-height: 1.3;
@@ -614,4 +615,11 @@ a:hover .pfeil-zeig, a:focus-visible .pfeil-zeig { animation: pfeil-zeig 1.2s ea
 }
 .werk-text .uebersicht figcaption {
   font-size: 0.92rem; line-height: 1.55; color: var(--color-muted-foreground);
+}
+
+/* Sinngemäße Wiedergabe (2026-11-28, Elefanten/Heisenberg): kein wörtliches
+ * Zitat, daher ohne Anführungszeichen und etwas leiser gesetzt. */
+.werk-text .tafel .zitat.sinngemaess {
+  font-style: italic;
+  color: color-mix(in oklch, var(--color-foreground) 85%, transparent);
 }
