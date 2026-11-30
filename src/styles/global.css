@@ -166,6 +166,25 @@
   box-shadow: 0 0 12px oklch(0.72 0.14 68 / 0.20);
 }
 
+/* Schwarze Vignette für Vorschaubilder auf der Startseite (2026-11-30).
+   Verlauf gemessen an /bilder/teslaflower/01-hero.jpg: frei bis ~64 % des
+   Wegs zur Ecke, dann gleichmäßig dunkler, in den Ecken fast schwarz.
+   Liegt über dem Bild und zoomt beim Überfahren nicht mit. */
+.vignette { position: relative; }
+.vignette::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: radial-gradient(circle farthest-corner at center,
+    rgb(0 0 0 / 0) 64%,
+    rgb(0 0 0 / 0.14) 71%,
+    rgb(0 0 0 / 0.43) 78%,
+    rgb(0 0 0 / 0.69) 85%,
+    rgb(0 0 0 / 0.87) 92%,
+    rgb(0 0 0 / 0.97) 100%);
+}
+
 .text-glow-amber {
   text-shadow:
     0 0 28px oklch(0.72 0.14 68 / 0.35),

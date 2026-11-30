@@ -84,7 +84,7 @@ const zitate = [
         <div class="max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-6 sm:gap-8 items-start">
           <a href={`/werke/${aktuellesWerk.id}`} class="block group max-w-[10rem] w-full mx-auto">
             {aktuellesWerk.data.bild && (
-              <div class="overflow-hidden rounded-sm border border-[var(--color-border)] group-hover:glow-amber-sm transition-shadow duration-500 aspect-square bg-[var(--color-card)]">
+              <div class="vignette overflow-hidden rounded-sm border border-[var(--color-border)] group-hover:glow-amber-sm transition-shadow duration-500 aspect-square bg-[var(--color-card)]">
                 <img
                   src={aktuellesWerk.data.bild}
                   alt={aktuellesWerk.data.titel}
@@ -135,11 +135,12 @@ const zitate = [
             <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-muted-foreground)]/80 mt-16 mb-6 text-center" data-abschnitt="Weitere Werke">
               Weitere Werke
             </div>
+            {/* Vignette nach dem Vorbild der Tesla Blume; sie selbst hat den Verlauf schon im Bild. */}
             <div class="flex flex-wrap justify-center gap-6 md:gap-8 max-w-5xl mx-auto">
               {weitereWerke.map((werk) => (
                 <a href={`/werke/${werk.id}`} class="block group w-[10rem]">
                   {werk.data.bild && (
-                    <div class="overflow-hidden rounded-sm border border-[var(--color-border)] group-hover:glow-amber-sm transition-shadow duration-500 mb-3 aspect-square bg-[var(--color-card)]">
+                    <div class:list={["overflow-hidden rounded-sm border border-[var(--color-border)] group-hover:glow-amber-sm transition-shadow duration-500 mb-3 aspect-square bg-[var(--color-card)]", { vignette: werk.id !== "2024-teslablume" }]}>
                       <img
                         src={werk.data.bild}
                         alt={werk.data.titel}
