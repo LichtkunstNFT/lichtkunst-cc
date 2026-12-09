@@ -11,6 +11,8 @@ export const WERK_ZU_WERK: Record<string, string> = {
   "2025-lichtei": "2026-cosmic-eggs",
   "2024-teslablume": "2025-lichtei",
   "2014-erscheinung": "2019-blue-fluid",
+  "2019-schwarz-rot-gold": "2026-cosmic-eggs",
+  "2009-die-kunst-der-liebe": "2019-schwarz-rot-gold",
 };
 
 // Mehrere Einträge = Reihenfolge der Vorliebe; verborgene Texte werden übersprungen.
