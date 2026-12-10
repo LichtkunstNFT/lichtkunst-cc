@@ -13,6 +13,7 @@ tags:
   - einheit
   - "2019"
 ausblenden: false
+startseite: true
 ---
 
 Zu den Offenen Ateliers des BBK Sachsen-Anhalt am Tag der Deutschen Einheit

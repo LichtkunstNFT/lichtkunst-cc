@@ -14,6 +14,7 @@ tags:
   - salz
   - "2009"
 ausblenden: false
+startseite: true
 ---
 
 2009, zwanzig Jahre nach dem Fall der Mauer, zeigte Istvan Seidel in Magdeburg
