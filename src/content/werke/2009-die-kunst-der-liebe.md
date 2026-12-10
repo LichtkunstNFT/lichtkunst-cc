@@ -16,8 +16,11 @@ tags:
 ausblenden: false
 ---
 
-2009, zwanzig Jahre nach dem Fall der Mauer, zeigte Istvan Seidel im Kabinett
-der Künste in Magdeburg „Die Kunst der Liebe“. Der Titel spielt auf Ovids
+2009, zwanzig Jahre nach dem Fall der Mauer, zeigte Istvan Seidel in Magdeburg
+„Die Kunst der Liebe“. Eingeladen hatte ihn der Neuroforscher Dr. Benjamin
+Völlger; Veranstalter war der Kulturanker e.V., der mit seiner Reihe „Kabinett
+der Künste“ leerstehende Gebäude der Stadt für einige Wochen mit Kunst füllt.
+Der Titel spielt auf Ovids
 Lehrgedicht *Ars amatoria* an. Zu hören waren aber die Liebesgeschichten, die
 Ovid in seinen *Metamorphosen* erzählt: von Paaren – Göttern, Nymphen,
 Menschen –, die aufeinandertreffen, und davon, wie ihre Geschichten ausgehen.
@@ -71,6 +74,8 @@ Schiefer wachsen.
 ## Daten
 
 - **Ausstellung:** „Die Kunst der Liebe“, Kabinett der Künste, Magdeburg, 2009
+- **Veranstalter:** Kulturanker e.V., Magdeburg
+- **Einladung:** Dr. Benjamin Völlger, Neuroforscher
 - **Werke:** Malerei, Lichtinstallation mit Kartons, Salz und Kindheitsfotografien, Lesung aus Ovid, Taschenlampen für die Besucher
 - **Fotos:** Langzeitbelichtungen der Installation
 - **Zitate:** Ovid, *Metamorphosen*, übersetzt von Johann Heinrich Voß, 1798
