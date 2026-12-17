@@ -75,13 +75,15 @@ const zitate = [
   </script>
 
   {aktuellesWerk && (
-    <section class="mt-4">
-      <div class="max-w-6xl mx-auto px-6 pt-1 pb-12">
-        <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-accent)] mb-6 text-center animate-pulse-glow" data-abschnitt="Aktuelles Werk">
+    <section class="mt-3">
+      {/* Aktuell-Block kompakt (2026-12-17): höher gerückt, Text und Knopf kleiner,
+          damit die Weiteren Werke beim ersten Blick schon zu sehen sind. Das Bild bleibt 10rem. */}
+      <div class="max-w-6xl mx-auto px-6 pt-0 pb-12">
+        <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-accent)] mb-3 text-center animate-pulse-glow" data-abschnitt="Aktuelles Werk">
           Aktuell
         </div>
 
-        <div class="max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-6 sm:gap-8 items-start">
+        <div class="max-w-2xl mx-auto grid grid-cols-1 sm:grid-cols-[10rem_1fr] gap-4 sm:gap-6 items-start">
           <a href={`/werke/${aktuellesWerk.id}`} class="block group max-w-[10rem] w-full mx-auto">
             {aktuellesWerk.data.bild && (
               <div class="vignette overflow-hidden rounded-sm border border-[var(--color-border)] group-hover:glow-amber-sm transition-shadow duration-500 aspect-square bg-[var(--color-card)]">
@@ -95,32 +97,39 @@ const zitate = [
           </a>
           <div class="text-center sm:text-left">
             {aktuellesWerk.data.serie && (
-              <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-accent)] mb-2">
+              <div class="text-[0.65rem] tracking-[0.3em] uppercase text-[var(--color-accent)] mb-1">
                 {aktuellesWerk.data.serie}
               </div>
             )}
-            <h2 class="heading-serif text-2xl md:text-3xl text-[var(--color-foreground)] mb-3">
+            <h2 class="heading-serif text-xl md:text-2xl text-[var(--color-foreground)] mb-1.5">
               <a href={`/werke/${aktuellesWerk.id}`} class="hover:text-[var(--color-accent)] transition-colors">
                 {aktuellesWerk.data.titel}
               </a>
             </h2>
             {aktuellesWerk.data.beschreibung_kurz && (
-              <p class="text-sm leading-relaxed text-[var(--color-muted-foreground)] mb-5">
+              <p class="text-[0.8rem] leading-snug text-[var(--color-muted-foreground)] mb-3">
                 {aktuellesWerk.data.beschreibung_kurz}
               </p>
             )}
             {aktuellesWerk.id === NFT_AKTUELL.werk && (
-              <div class="mb-5">
-                <p class="text-sm text-[var(--color-foreground)] mb-3">{NFT_AKTUELL.zeile}{NFT_AKTUELL.stand && ` ${NFT_AKTUELL.stand}`}</p>
-                <a href={NFT_AKTUELL.url} target="_blank" rel="noopener" class="nft-knopf">
-                  Als NFT erwerben <span class="pfeil-zeig" aria-hidden="true">→</span>
-                </a>
+              <div class="mb-2.5">
+                <p class="text-xs text-[var(--color-foreground)] mb-2">{NFT_AKTUELL.zeile}{NFT_AKTUELL.stand && ` ${NFT_AKTUELL.stand}`}</p>
+                <div class="flex flex-wrap items-center justify-center sm:justify-start gap-x-4 gap-y-2">
+                  <a href={NFT_AKTUELL.url} target="_blank" rel="noopener" class="nft-knopf nft-knopf-klein">
+                    Als NFT erwerben <span class="pfeil-zeig" aria-hidden="true">→</span>
+                  </a>
+                  <a href={`/werke/${aktuellesWerk.id}`} class="text-xs text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-foreground)] transition-colors">
+                    Zum Werk →
+                  </a>
+                </div>
               </div>
             )}
-            <div class="flex flex-col gap-2 text-sm">
-              <a href={`/werke/${aktuellesWerk.id}`} class="text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-foreground)] transition-colors">
-                Zum Werk →
-              </a>
+            <div class="flex flex-col gap-1 text-xs">
+              {aktuellesWerk.id !== NFT_AKTUELL.werk && (
+                <a href={`/werke/${aktuellesWerk.id}`} class="text-[var(--color-accent)] underline underline-offset-4 hover:text-[var(--color-foreground)] transition-colors">
+                  Zum Werk →
+                </a>
+              )}
               {textZumAktuellen && (
                 <a href={`/blog/${textZumAktuellen.id}`} class="text-[var(--color-muted-foreground)] hover:text-[var(--color-accent)] transition-colors">
                   Dazu im Journal: <span class="underline underline-offset-4">{textZumAktuellen.data.titel}</span> →
@@ -132,7 +141,7 @@ const zitate = [
 
         {weitereWerke.length > 0 && (
           <>
-            <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-muted-foreground)]/80 mt-16 mb-6 text-center" data-abschnitt="Weitere Werke">
+            <div class="text-[0.7rem] tracking-[0.3em] uppercase text-[var(--color-muted-foreground)]/80 mt-7 mb-3 text-center" data-abschnitt="Weitere Werke">
               Weitere Werke
             </div>
             {/* Vignette nach dem Vorbild der Tesla Blume; sie selbst hat den Verlauf schon im Bild. */}

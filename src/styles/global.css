@@ -537,6 +537,8 @@ a:hover .pfeil-zeig, a:focus-visible .pfeil-zeig { animation: pfeil-zeig 1.2s ea
   transition: box-shadow 0.3s;
 }
 .nft-knopf:hover { box-shadow: 0 0 30px color-mix(in oklch, var(--color-accent) 55%, transparent); }
+/* Kleinere Fassung für den Aktuell-Block der Startseite (2026-12-17) */
+.nft-knopf-klein { padding: 0.5rem 1rem; font-size: 0.7rem; gap: 0.4rem; }
 
 .nft-box {
   margin: 0 0 2.5rem; padding: 1.5rem 1.75rem; border-radius: 2px;
