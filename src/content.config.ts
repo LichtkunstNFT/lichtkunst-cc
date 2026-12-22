@@ -11,6 +11,8 @@ const werke = defineCollection({
     seitentitel: z.string().optional(),
     // weitere Namen des Werks; erzeugt strukturierte Daten (VisualArtwork) für Suchmaschinen
     andere_namen: z.array(z.string()).optional(),
+    // Maße in Zentimetern für die strukturierten Daten
+    masse_cm: z.object({ breite: z.number(), hoehe: z.number(), tiefe: z.number().optional() }).optional(),
     // Zitat im Seitenkopf mit Quelle; mit Zitat steht der Titel über dem Bild
     zitat: z.string().optional(),
     zitat_quelle: z.string().optional(),

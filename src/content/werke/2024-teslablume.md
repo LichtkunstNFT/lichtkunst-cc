@@ -7,6 +7,10 @@ andere_namen:
   - Teslaflower
   - Tesla Blume
   - Tesla Flower
+masse_cm:
+  breite: 43
+  hoehe: 43
+  tiefe: 23
 datum: 2024-10-01
 bild: /bilder/teslaflower/01-hero.jpg
 raumbild: /bilder/teslaflower/teslablume-regenbogen-blitz.jpg
@@ -91,7 +95,7 @@ Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2023-gegen-die-schwerkraft|Gegen 
 
 <section lang="en">
 <h2>Tesla Flower: in English</h2>
-<p><strong>Teslaflower</strong> (German: <em>Teslablume</em>) is a light installation by Istvan Seidel, a light artist based in Halle, Germany. The tip of a Tesla coil rises through a stack of black vinyl records and draws lightning across their surface. Each discharge makes a sound; a microphone picks it up and turns it into colour in the ring of light behind the disc. The frame is a wire decagon, once a fruit basket from an antique shop. No two flashes are ever the same. The work was shown once, for two weeks in 2024, at Künstlerhaus 188 in Halle.</p>
+<p><strong>Teslaflower</strong> (German: <em>Teslablume</em>) is a light installation by Istvan Seidel, a light artist based in Halle, Germany. The tip of a Tesla coil rises through a stack of black vinyl records and draws lightning across their surface. Each discharge makes a sound; a microphone picks it up and turns it into colour in the ring of light behind the disc. The frame is a wire decagon, once a fruit basket from an antique shop. No two flashes are ever the same. The object measures 43 cm in diameter and 23 cm in depth, hangs on a single nail, needs two power sockets and can be controlled by a phone app. The work was shown once, for two weeks in 2024, at Künstlerhaus 188 in Halle.</p>
 </section>
 
 ## Daten
@@ -99,6 +103,10 @@ Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2023-gegen-die-schwerkraft|Gegen 
 - **Titel:** Teslablume / Teslaflower
 - **Entstehung:** 2024
 - **Material:** Teslaspule, Schallplatten, Drahtgeflecht (Zehneck), LED-Streifen mit Mikrofon, Holz
+- **Maße:** Durchmesser 43 cm, Tiefe 23 cm
+- **Strom:** zwei Steckdosen, eine für die Teslaspule, eine für den LED-Streifen
+- **Steuerung:** per Handy-App, für Lichtstimmungen und Musik
+- **Hängung:** an der Wand, ein einfacher Nagel genügt
 - **Ausstellung:** „komm raus zum Spielen“, Hallescher Kunstverein, Künstlerhaus 188, Halle (Saale), 2024
 - **NFT-Kollektion:** [Tesla Flower auf Getgems](https://getgems.io/teslaflower)
 

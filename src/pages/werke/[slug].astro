@@ -27,6 +27,7 @@ const datum = werk.data.datum.toLocaleDateString("de-DE", {
 
 // Strukturierte Daten zum Werk, nur wenn weitere Namen angegeben sind
 const SITE = "https://lichtkunst.cc";
+const cm = (wert?: number) => wert && { "@type": "Distance", name: `${wert} cm` };
 const kunstwerk = werk.data.andere_namen && {
   "@context": "https://schema.org",
   "@type": "VisualArtwork",
@@ -37,6 +38,9 @@ const kunstwerk = werk.data.andere_namen && {
   description: werk.data.beschreibung_kurz,
   url: `${SITE}/werke/${werk.id}/`,
   image: werk.data.bild && SITE + werk.data.bild,
+  width: cm(werk.data.masse_cm?.breite),
+  height: cm(werk.data.masse_cm?.hoehe),
+  depth: cm(werk.data.masse_cm?.tiefe),
   creator: { "@id": SITE + "/#person" },
 };
 ---
