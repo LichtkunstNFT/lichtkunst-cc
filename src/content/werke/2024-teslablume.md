@@ -4,7 +4,8 @@ untertitel: Eine Blume aus Blitz, Klang und Licht
 seitentitel: "Teslablume (Tesla Flower) – Lichtinstallation mit Teslaspule | Istvan Seidel"
 datum: 2024-10-01
 bild: /bilder/teslaflower/01-hero.jpg
-bild_alt: "Teslablume / Teslaflower: schwarze Scheibe mit weißem Blitz, rot leuchtender Lichtkranz im Zehneck aus Draht"
+raumbild: /bilder/teslaflower/teslablume-regenbogen-blitz.jpg
+bild_alt: "Teslablume / Teslaflower: weißer Blitz auf dunkler Scheibe, am Rand Licht in Regenbogenfarben"
 serie: Lichtinstallation
 beschreibung_kurz: "Teslablume, englisch Tesla Flower: Eine Teslaspule zeichnet Blitze auf schwarzes Vinyl, und ein Lichtkranz im Zehneck antwortet auf ihren Klang. Lichtinstallation, 2024."
 zitat: "Von allen Formen der alles durchdringenden Energie der Natur, die, immer wechselnd und immer in Bewegung, wie eine Seele das träge Universum belebt, sind die der Elektrizität und des Magnetismus vielleicht die faszinierendsten."
@@ -19,47 +20,28 @@ tags:
 kommentare: true
 ---
 
-In der Mitte einer schwarzen Scheibe steht eine Metallspitze, und aus ihr
-wachsen Blitze. Sie verästeln sich über das Vinyl, jeder anders, keiner kommt
-ein zweites Mal. Um die Scheibe liegt ein Kranz aus farbigem Licht, gefasst von
-einem Zehneck aus Draht. Istvan Seidel nennt das Werk **Teslablume** und
-**Teslaflower**; beide Namen gelten gleich. Auch die Schreibweisen Tesla Blume
-und Tesla Flower meinen dieses Werk.
+Ich nenne sie **Teslablume** und **Teslaflower**, beide Namen gelten gleich
+(auch Tesla Blume oder Tesla Flower geschrieben). In ihrer Mitte sitzt die Spitze
+einer Teslaspule, etwa fünf Zentimeter lang, dem Betrachter entgegen wie ein
+Pfeil. Aus ihr wachsen Blitze über schwarzes Vinyl. Jeder ist anders, keiner
+kommt ein zweites Mal.
 
-## Ton wird Blitz, Klang wird Farbe
+<p class="kreislauf">Ton wird zu Blitz, Blitz zu Klang, Klang zu Farbe.</p>
 
-Das Gerüst war einmal ein Obstkorb aus einem Antiquitätenladen: ein Drahtgeflecht
-in Form eines Zehnecks. Darin liegen mehrere Schallplatten übereinander, mit
-kleinen Holzklötzchen auf Abstand gehalten, dahinter in Stufen ein von Hand
-verlöteter LED-Streifen. Durch das Loch in der Mitte ragt die Spitze einer
-Teslaspule etwa fünf Zentimeter heraus, dem Betrachter entgegen.
+Die Entladung gibt einen meist sehr hohen Ton ab, die Spule kann auch eine Melodie
+spielen. Hinter der Scheibe hört ein Mikrofon zu, und der Lichtstreifen setzt den
+Klang um: Er wechselt oder mischt die Farbe, blinkt, wird heller oder dunkler.
 
-Die Spule entlädt sich als Blitz über die Oberfläche der Schallplatte. Dabei gibt
-sie einen meist sehr hohen Ton ab, sie kann auch eine Melodie spielen. Ein
-Mikrofon am Lichtstreifen nimmt den Klang auf und setzt ihn um: Die Farbe
-wechselt oder mischt sich, das Licht blinkt, wird heller oder dunkler.
+<section class="farbraum" style="--licht: oklch(0.45 0.13 155 / 0.6)"><div class="farbraum-innen"><img src="/bilder/teslaflower/teslablume-gruen.jpg" alt="Teslablume in Grün: schwarze Scheibe mit kreuzförmigem Blitz, grüner Lichtkranz im Zehneck" loading="lazy" /><div><p class="farbraum-satz">Der Blitz schneidet wie ein Schwert ins Schwarze.</p><p class="farbraum-text">Grün ist für mich die Farbe der Hoffnung. Man weiß nicht, wohin der Blitz sich ausbreitet und welche Figuren er bildet. Hier kommt der Zufall ins Spiel.</p><p class="farbraum-text">Das Zehneck war einmal ein Obstkorb aus einem Antiquitätenladen. Darin liegen Schallplatten übereinander, mit Holzklötzchen auf Abstand gehalten. Aufgenommen in meinem Schrebergarten.</p></div></div></section>
+<section class="farbraum rechts" style="--licht: oklch(0.42 0.17 15 / 0.6)"><div class="farbraum-innen"><img src="/bilder/teslaflower/01-hero.jpg" alt="Teslaflower in Rot: weißer Blitz auf schwarzer Scheibe, roter Lichtkranz im Zehneck" loading="lazy" /><div><p class="farbraum-satz">Licht ist Geometrie, Geometrie ist Licht.</p><p class="farbraum-text">Eine geballte Ladung und ihre Entladung, die es so kein zweites Mal geben wird. An der harten, runden Kante der Scheibe endet das Schwarz, und das Rot beginnt.</p></div></div></section>
+<section class="farbraum" style="--licht: oklch(0.40 0.20 265 / 0.65)"><div class="farbraum-innen"><img src="/bilder/teslaflower/teslablume-blau.jpg" alt="Teslaflower in Blau: Blitz mit mehreren Armen auf schwarzer Scheibe, tiefblaues Licht im Zehneck" loading="lazy" /><div><p class="farbraum-satz">Eine Qualle oder ein ähnliches Tiefseewesen?</p><p class="farbraum-text">Meditatives Blau wie in der Tiefsee. Von einer Sekunde auf die andere verändert die Blume ihren Charakter und die Stimmung um sich herum. Niemand weiß, wie sie im nächsten Moment erscheint, denn sie ist Millionen Kunstwerke in einem.</p></div></div></section>
 
-## Drei Zustände
+## Zwei Künstler treffen aufeinander
 
-<div class="tafeln">
-<section class="tafel"><img src="/bilder/teslaflower/teslablume-gruen.jpg" alt="Teslablume in Grün: schwarze Scheibe mit kreuzförmigem Blitz, grüner Lichtkranz im Zehneck" loading="lazy" /><div class="tafel-text"><p class="zitat">Der Blitz schneidet wie ein Schwert ins Schwarze.</p><p class="zitat-herkunft">Grün · Oktober 2024</p><p class="zitat-erklaerung">Eine Momentaufnahme aus dem Schrebergarten, in dem die Teslablume entstand. Helle Linien laufen strahlenförmig vom Rand der Scheibe zu den Ecken des Zehnecks. Niemand weiß vorher, wohin der Blitz sich ausbreitet und welche Figur er bildet. Hier kommt der Zufall ins Spiel.</p></div></section>
-<section class="tafel"><img src="/bilder/teslaflower/teslablume-blau.jpg" alt="Teslaflower in Blau: Blitz mit mehreren Armen auf schwarzer Scheibe, tiefblaues Licht im Zehneck" loading="lazy" /><div class="tafel-text"><p class="zitat">Eine Qualle oder ein ähnliches Tiefseewesen?</p><p class="zitat-herkunft">Blau · Oktober 2024</p><p class="zitat-erklaerung">Dasselbe Objekt, wenige Tage später, in einem meditativen Blau wie in der Tiefsee. Der Blitz hat fünf große und drei kleine Arme, dazwischen feine Verästelungen. Von einer Sekunde auf die andere ändert die Teslablume ihren ganzen Charakter. Sie ist Millionen Kunstwerke in einem.</p></div></section>
-<section class="tafel"><img src="/bilder/teslaflower/teslablume-regenbogen-blitz.jpg" alt="Nahaufnahme der Teslablume: weiße Blitzfigur auf dunkler Scheibe, am Rand Licht in Regenbogenfarben" loading="lazy" /><div class="tafel-text"><p class="zitat">Nicht ein Bild, sondern Millionen Bilder und Stimmungen.</p><p class="zitat-herkunft">Regenbogen · Oktober 2024</p><p class="zitat-erklaerung">Aus der Nähe wird der Blitz zum Fraktal: Jeder Arm teilt sich wieder in kleinere Arme. Am Rand mischen sich alle Farben, durchzogen von Teilen des Drahtgitters. Die Figur stand nur den Bruchteil einer Sekunde und ist nicht wiederholbar.</p></div></section>
-</div>
-
-## Im Künstlerhaus 188
-
-<div class="tafeln">
-<section class="tafel"><img src="/bilder/teslaflower/teslablume-ausstellung-kuenstlerhaus-188.jpg" alt="Istvan Seidel, von hinten gesehen, erklärt die blau leuchtende Teslablume in der Ausstellung im Künstlerhaus 188 in Halle" loading="lazy" /><div class="tafel-text"><p class="zitat">Ein einziges Mal öffentlich gezeigt.</p><p class="zitat-herkunft">„komm raus zum Spielen“ · Hallescher Kunstverein, 2024</p><p class="zitat-erklaerung">Zwei Wochen lang war die Teslablume im Künstlerhaus 188 in Halle (Saale) zu sehen. Das Foto zeigt den Künstler bei der Vernissage, wie er das Werk erklärt. Hier sieht man seine wahre Größe: eine Scheibe an der Wand, die einen ganzen Raum in tiefblaues Licht taucht.</p></div></section>
-</div>
-
-## Zwei Künstler, ein Bild
-
-Während Istvan Seidel die Teslablume vorführte, fotografierte die Fotokünstlerin
-**Dr. Angela Dolgner** sie aus verschiedenen Winkeln, mit überlagerten Bildern
-und wechselnden Belichtungszeiten. Das Zehneck vervielfacht sich, kippt und
-verschiebt sich, als würde die Blume fliegen. Fest bleibt nur der dunkle Fleck in
-der Mitte, der Fels in der Brandung.
+Ich führte die Blume vor, und die Fotokünstlerin **Dr. Angela Dolgner**
+fotografierte: aus verschiedenen Winkeln, mit überlagerten Bildern und wechselnden
+Belichtungszeiten. Wie in einem Traum scheint die Teslablume zu fliegen. Nur der
+dunkle Fleck in der Mitte bleibt, der Fels in der Brandung.
 
 <div class="galerie quer">
 <figure><img src="/bilder/teslaflower/teslaflower-dolgner-violett.jpg" alt="Teslaflower, Mehrfachbelichtung in Blau und Violett, Foto Dr. Angela Dolgner" loading="lazy" /><figcaption>Foto: Dr. Angela Dolgner</figcaption></figure>
@@ -67,27 +49,21 @@ der Mitte, der Fels in der Brandung.
 <figure><img src="/bilder/teslaflower/teslaflower-dolgner-haende.jpg" alt="Zwei Hände über der Scheibe der Teslablume, Mehrfachbelichtung, Foto Dr. Angela Dolgner" loading="lazy" /><figcaption>Foto: Dr. Angela Dolgner</figcaption></figure>
 </div>
 
-## Jenseits des rechten Winkels
+Oben und unten, rechts und links, vorn und hinten verlieren in diesen Bildern ihre
+Bedeutung. Das rechtwinklige Raumbild, das wir Euklid und Descartes verdanken, ist
+nicht das einzig mögliche. Ich halte mich eher an das Pentagramm der Pythagoreer
+und an Platons Körper; auch das Zehneck ist ein verdoppeltes Fünfeck. Und ich
+denke an Marcel Duchamp, der in den Notizen zu seinem *Großen Glas* über die vierte
+Dimension nachdachte und dem Zufall einen Platz im Werk gab.
 
-Oben und unten, rechts und links, vorn und hinten: Dieses Raumbild gründet auf
-Euklids Geometrie, und seit René Descartes denken wir es als rechtwinkliges
-Koordinatenkreuz. Die Teslablume setzt ihm eine andere Ordnung entgegen. Ihr
-Rahmen ist ein Zehneck, ein verdoppeltes Fünfeck, in dem wie im Pentagramm der
-Pythagoreer der Goldene Schnitt steckt.
+<section class="farbraum rechts" style="--licht: oklch(0.38 0.20 268 / 0.6)"><div class="farbraum-innen"><img class="ganz" src="/bilder/teslaflower/teslablume-ausstellung-kuenstlerhaus-188.jpg" alt="Istvan Seidel, von hinten gesehen, erklärt die blau leuchtende Teslablume in der Ausstellung im Künstlerhaus 188 in Halle" loading="lazy" /><div><p class="farbraum-satz">Einmal gezeigt, zwei Wochen lang.</p><p class="farbraum-text">2024 im Künstlerhaus 188 in Halle (Saale), in der Ausstellung „komm raus zum Spielen“ des Halleschen Kunstvereins. Hier erkläre ich das Werk bei der Vernissage. Man sieht, wie klein die Blume ist und wie weit ihr Licht reicht: Sie taucht den ganzen Raum in Blau.</p></div></div></section>
 
-Ein zweiter Bezug ist Marcel Duchamp. In den Notizen zu seinem *Großen Glas*
-(1915–1923) beschäftigte er sich auch mit der vierten Dimension, und auch dort
-half der Zufall, die Bilder zu formen. Die geordnete Form und das Licht verbinden
-die Teslablume mit dem [[2025-lichtei|Lichtei]]; das scheinbar Unmögliche teilt
-sie mit [[2023-gegen-die-schwerkraft|Gegen die Schwerkraft]].
+## Nebenwege
 
-## Aus der Werkstatt
-
-Ein halbes Jahr voller Experimente und Fehlschläge ging dem Werk voraus.
-Schallplatten wurden erhitzt, verformt, zerschnitten, bemalt und der Witterung
-ausgesetzt. Dabei entstand ein Nebenprodukt: eine Single, die vor einer verbeulten
-Langspielplatte zu schweben scheint, von hinten beleuchtet. Sie wirkt weniger
-streng als die Teslablume, amorpher und flüssiger.
+Ein halbes Jahr habe ich experimentiert, mit vielen Fehlschlägen. Ich habe
+Schallplatten erhitzt, verformt, zerschnitten, bemalt und dem Wetter ausgesetzt.
+Übrig blieb ein Nebenprodukt, das ich mag: eine Single, die vor einer verbeulten
+Langspielplatte zu schweben scheint.
 
 <div class="galerie">
 <figure><img src="/bilder/teslaflower/teslablume-werkstatt-gruen.jpg" alt="Werkstattversuch zur Teslablume: Single vor verformter Schallplatte, grün beleuchtet" loading="lazy" /><figcaption>Versuch in Grün</figcaption></figure>
@@ -95,14 +71,18 @@ streng als die Teslablume, amorpher und flüssiger.
 <figure><img src="/bilder/teslaflower/teslablume-werkstatt-blau.jpg" alt="Werkstattversuch zur Teslablume: Single vor verformter Schallplatte, blau beleuchtet" loading="lazy" /><figcaption>Versuch in Blau</figcaption></figure>
 </div>
 
-Auch künstliche Intelligenz gehörte zu den Versuchen. In diesem Bild stammen die
-Blitze nicht aus der Spule. Sie sind die Deutung einer KI, die ein Foto von
-Dr. Angela Dolgner weiterbearbeitet hat und dabei außer Kontrolle gerät wie der
-Besen in Goethes *Zauberlehrling*.
+Ein Werk hat keinen Anfang und kein Ende. Der Künstler hört nur irgendwann auf,
+daran zu arbeiten.
 
 <div class="uebersicht einzeln">
 <figure><img src="/bilder/teslaflower/teslaflower-ki-variation.jpg" alt="Mit KI bearbeitete Variation der Teslaflower: Blitze über Scheibe und Händen" loading="lazy" /><figcaption>Mit KI bearbeitet, nach einem Foto von Dr. Angela Dolgner</figcaption></figure>
 </div>
+
+Diese Blitze kamen nicht aus der Spule, sondern aus einer KI. Sie kann vieles
+verbessern, gerät aber leicht außer Kontrolle, wie der Besen in Goethes
+*Zauberlehrling*.
+
+Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2023-gegen-die-schwerkraft|Gegen die Schwerkraft]]
 
 <section lang="en">
 <h2>Tesla Flower: in English</h2>

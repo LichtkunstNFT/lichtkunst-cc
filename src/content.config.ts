@@ -12,6 +12,8 @@ const werke = defineCollection({
     // Zitat im Seitenkopf mit Quelle; mit Zitat steht der Titel über dem Bild
     zitat: z.string().optional(),
     zitat_quelle: z.string().optional(),
+    // Kopf als dunkler Raum: Zitat, Titel und großes Bild nebeneinander, volle Breite
+    raumbild: z.string().optional(),
     // Bildbeschreibung des Kopfbildes; ohne Angabe der Titel
     bild_alt: z.string().optional(),
     datum: z.coerce.date(),

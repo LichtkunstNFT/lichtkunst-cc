@@ -659,3 +659,48 @@ a:hover .pfeil-zeig, a:focus-visible .pfeil-zeig { animation: pfeil-zeig 1.2s ea
 /* Querformatige Fotos in der Galerie: auf dem Telefon untereinander */
 @media (max-width: 639px) { .werk-text .galerie.quer { grid-template-columns: 1fr; } }
 .werk-text .bildnachweis { font-size: 0.85rem; line-height: 1.6; }
+
+/* ─── Farbräume (2026-12-22, Teslablume) ───
+ * Volle Breite: Das Werk leuchtet aus dem dunklen Grund, sein Licht färbt den
+ * Abschnitt. Farbe je Raum über --licht. Bilder höchstens 28rem breit. */
+main:has(.farbraum, .raumkopf) { overflow-x: clip; }
+.raumkopf, .werk-text .farbraum { width: 100vw; margin-left: calc(50% - 50vw); }
+.raumkopf { background: radial-gradient(ellipse 50% 75% at 72% 50%, oklch(0.36 0.17 275 / 0.6), transparent 75%); }
+.raumkopf-innen, .farbraum-innen {
+  max-width: 64rem; margin: 0 auto; padding: 3.5rem 1.5rem;
+  display: grid; grid-template-columns: 1fr; gap: 2rem; align-items: center;
+}
+.raumkopf img, .werk-text .farbraum img {
+  display: block; width: 100%; max-width: 28rem; height: auto; aspect-ratio: 1; object-fit: cover;
+  margin: 0 auto; border: 0; border-radius: 0; user-select: none;
+  -webkit-mask-image: radial-gradient(circle closest-side, #000 82%, transparent 100%);
+          mask-image: radial-gradient(circle closest-side, #000 82%, transparent 100%);
+}
+.raumkopf h1 { font-size: clamp(2.6rem, 6vw, 4.25rem); line-height: 1.02; color: var(--color-foreground); }
+.raumkopf-unter { font-family: var(--font-display); font-size: 1.35rem; margin-top: 0.8rem; color: color-mix(in oklch, var(--color-foreground) 78%, transparent); }
+.raumkopf-daten { font-size: 0.85rem; margin-top: 0.8rem; color: var(--color-muted-foreground); }
+.raumkopf-zitat { margin-bottom: 2.25rem; }
+.raumkopf-zitat blockquote { font-family: var(--font-display); font-style: italic; font-size: clamp(1.2rem, 2.2vw, 1.45rem); line-height: 1.4; color: color-mix(in oklch, var(--color-foreground) 88%, transparent); }
+.raumkopf-zitat figcaption { margin-top: 0.6rem; font-size: 0.8rem; line-height: 1.5; color: var(--color-muted-foreground); }
+.werk-text .farbraum { background: radial-gradient(ellipse 55% 70% at 28% 50%, var(--licht), transparent 78%); }
+.werk-text .farbraum-satz { font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.6rem); line-height: 1.15; color: var(--color-foreground); margin: 0 0 1rem; }
+.werk-text .farbraum-text { font-size: 1rem; line-height: 1.7; max-width: 30rem; margin: 0 0 1rem; color: color-mix(in oklch, var(--color-foreground) 82%, transparent); }
+.werk-text .farbraum-text:last-child { margin-bottom: 0; }
+.werk-text .kreislauf {
+  font-family: var(--font-display); font-size: clamp(1.7rem, 4.5vw, 2.6rem); line-height: 1.25;
+  color: var(--color-foreground); text-align: center; text-wrap: balance; margin: 2.5rem 0;
+}
+@media (min-width: 768px) {
+  .raumkopf-innen, .farbraum-innen { grid-template-columns: 1fr 1fr; gap: 3.5rem; padding-top: 4.5rem; padding-bottom: 4.5rem; }
+  .farbraum.rechts img { order: 2; }
+  .werk-text .farbraum.rechts { background: radial-gradient(ellipse 55% 70% at 72% 50%, var(--licht), transparent 78%); }
+}
+/* Ausstellungsfoto: ungeschnitten, nur die Ränder laufen aus */
+.werk-text .farbraum img.ganz { aspect-ratio: auto; object-fit: contain; max-width: 22rem; -webkit-mask-image: none; mask-image: none; }
+/* Kopfbild: nur die äußeren Kanten laufen aus, damit der Regenbogenrand sichtbar bleibt */
+.raumkopf img {
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(transparent, #000 14%, #000 86%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 14%, #000 86%, transparent), linear-gradient(transparent, #000 14%, #000 86%, transparent);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+.raumkopf h1 span { display: block; }

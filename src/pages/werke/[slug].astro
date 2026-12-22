@@ -2,6 +2,7 @@
 import Layout from "../../layouts/Layout.astro";
 import Comments from "../../components/Comments.astro";
 import Kopf from "../../components/WerkKopf.astro";
+import RaumKopf from "../../components/RaumKopf.astro";
 import Weiter from "../../components/Weiter.astro";
 import NewsletterForm from "../../components/NewsletterForm.astro";
 import { NEWSLETTER_NACH_TEXT } from "../../verbindungen";
@@ -26,10 +27,11 @@ const datum = werk.data.datum.toLocaleDateString("de-DE", {
 ---
 
 <Layout title={werk.data.seitentitel ?? `${werk.data.titel}${werk.data.untertitel ? " – " + werk.data.untertitel : ""} – Lichtkunst`} description={werk.data.beschreibung_kurz} image={werk.data.bild} type="article">
-  <article class={`max-w-3xl mx-auto px-6 py-16 ${werk.data.tags?.includes("schiefer") ? "material-schiefer" : ""} ${werk.id === "2023-gegen-die-schwerkraft" ? "werk-gesperrt" : ""}`}>
-    {werk.data.zitat && <Kopf werk={werk} datum={datum} />}
+  <article class={`max-w-3xl mx-auto px-6 ${werk.data.raumbild ? "pb-16" : "py-16"} ${werk.data.tags?.includes("schiefer") ? "material-schiefer" : ""} ${werk.id === "2023-gegen-die-schwerkraft" ? "werk-gesperrt" : ""}`}>
+    {werk.data.raumbild && <RaumKopf werk={werk} />}
+    {werk.data.zitat && !werk.data.raumbild && <Kopf werk={werk} datum={datum} />}
 
-    {werk.data.bild && (
+    {werk.data.bild && !werk.data.raumbild && (
       <div class="mb-10 flex justify-center">
         <img
           src={werk.data.bild}
@@ -41,7 +43,7 @@ const datum = werk.data.datum.toLocaleDateString("de-DE", {
     )}
 
     {werk.data.getgems_url ? (
-      <p class="text-center text-[0.7rem] tracking-[0.25em] uppercase text-[var(--color-muted-foreground)]/70 mb-8 -mt-6">
+      <p class={`text-center text-[0.7rem] tracking-[0.25em] uppercase text-[var(--color-muted-foreground)]/70 mb-8 ${werk.data.raumbild ? "mt-8" : "-mt-6"}`}>
         Vorschau · Originale exklusiv als <a href="/nft/info" class="text-[var(--color-accent)] underline underline-offset-4">NFT</a>
       </p>
     ) : (
