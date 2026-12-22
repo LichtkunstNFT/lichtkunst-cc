@@ -646,3 +646,16 @@ a:hover .pfeil-zeig, a:focus-visible .pfeil-zeig { animation: pfeil-zeig 1.2s ea
   font-style: italic;
   color: color-mix(in oklch, var(--color-foreground) 85%, transparent);
 }
+
+/* ─── Zitat im Kopf einer Werkseite (2026-12-22, Teslablume) ─── */
+.kopf-zitat { margin: 1.75rem 0 0; padding-left: 1.25rem; border-left: 2px solid var(--color-accent); }
+.kopf-zitat blockquote {
+  font-family: var(--font-display); font-style: italic;
+  font-size: clamp(1.3rem, 2.6vw, 1.6rem); line-height: 1.35;
+  color: color-mix(in oklch, var(--color-foreground) 88%, transparent);
+}
+.kopf-zitat figcaption { margin-top: 0.7rem; font-size: 0.8rem; line-height: 1.5; color: var(--color-muted-foreground); }
+
+/* Querformatige Fotos in der Galerie: auf dem Telefon untereinander */
+@media (max-width: 639px) { .werk-text .galerie.quer { grid-template-columns: 1fr; } }
+.werk-text .bildnachweis { font-size: 0.85rem; line-height: 1.6; }

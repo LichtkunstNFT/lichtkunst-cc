@@ -7,6 +7,13 @@ const werke = defineCollection({
     titel: z.string(),
     // kleinere Zeile unter dem Werktitel
     untertitel: z.string().optional(),
+    // eigener Seitentitel für Suchmaschinen; ohne Angabe wird er aus dem Titel gebildet
+    seitentitel: z.string().optional(),
+    // Zitat im Seitenkopf mit Quelle; mit Zitat steht der Titel über dem Bild
+    zitat: z.string().optional(),
+    zitat_quelle: z.string().optional(),
+    // Bildbeschreibung des Kopfbildes; ohne Angabe der Titel
+    bild_alt: z.string().optional(),
     datum: z.coerce.date(),
     bild: z.string().optional(),
     serie: z.string().optional(),

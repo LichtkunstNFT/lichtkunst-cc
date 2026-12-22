@@ -1,6 +1,7 @@
 ---
 import Layout from "../../layouts/Layout.astro";
 import Comments from "../../components/Comments.astro";
+import Kopf from "../../components/WerkKopf.astro";
 import Weiter from "../../components/Weiter.astro";
 import NewsletterForm from "../../components/NewsletterForm.astro";
 import { NEWSLETTER_NACH_TEXT } from "../../verbindungen";
@@ -24,13 +25,15 @@ const datum = werk.data.datum.toLocaleDateString("de-DE", {
 });
 ---
 
-<Layout title={`${werk.data.titel}${werk.data.untertitel ? " – " + werk.data.untertitel : ""} – Lichtkunst`} description={werk.data.beschreibung_kurz} image={werk.data.bild} type="article">
+<Layout title={werk.data.seitentitel ?? `${werk.data.titel}${werk.data.untertitel ? " – " + werk.data.untertitel : ""} – Lichtkunst`} description={werk.data.beschreibung_kurz} image={werk.data.bild} type="article">
   <article class={`max-w-3xl mx-auto px-6 py-16 ${werk.data.tags?.includes("schiefer") ? "material-schiefer" : ""} ${werk.id === "2023-gegen-die-schwerkraft" ? "werk-gesperrt" : ""}`}>
+    {werk.data.zitat && <Kopf werk={werk} datum={datum} />}
+
     {werk.data.bild && (
       <div class="mb-10 flex justify-center">
         <img
           src={werk.data.bild}
-          alt={werk.data.titel}
+          alt={werk.data.bild_alt ?? werk.data.titel}
           draggable="false"
           class="w-[28rem] max-w-full h-auto aspect-square rounded-sm border border-[var(--color-border)] object-cover select-none"
         />
@@ -47,27 +50,7 @@ const datum = werk.data.datum.toLocaleDateString("de-DE", {
       </p>
     )}
 
-    <header class="mb-10">
-      {werk.data.serie && (
-        <div class="text-xs tracking-[0.3em] uppercase text-[var(--color-accent)] mb-4">
-          {werk.data.serie}
-        </div>
-      )}
-
-      <h1 class="heading-display text-5xl md:text-6xl text-[var(--color-foreground)] tracking-[0.04em] mb-4 text-glow-amber">
-        {werk.data.titel}
-      </h1>
-
-      {werk.data.untertitel && (
-        <p class="heading-serif text-lg md:text-xl text-[var(--color-foreground)]/75 -mt-1 mb-5 leading-snug">
-          {werk.data.untertitel}
-        </p>
-      )}
-
-      <div class="text-sm text-[var(--color-muted-foreground)] uppercase tracking-widest">
-        {datum}
-      </div>
-    </header>
+    {!werk.data.zitat && <Kopf werk={werk} datum={datum} />}
 
     <div class="werk-text font-body text-[var(--color-muted-foreground)] leading-relaxed [&_h2]:heading-serif [&_h2]:text-2xl [&_h2]:text-[var(--color-foreground)] [&_h2]:mt-12 [&_h2]:mb-5 [&_h3]:font-medium [&_h3]:text-[var(--color-foreground)] [&_h3]:mt-8 [&_h3]:mb-3 [&_p]:mb-5 [&_ul]:list-disc [&_ul]:ml-6 [&_ul]:mb-5 [&_li]:mb-1 [&_em]:text-[var(--color-foreground)]/90 [&_strong]:text-[var(--color-foreground)] [&_a]:text-[var(--color-accent)] [&_a]:underline [&_a]:underline-offset-4 [&_blockquote]:border-l-2 [&_blockquote]:border-[var(--color-accent)] [&_blockquote]:pl-5 [&_blockquote]:italic [&_blockquote]:font-display [&_blockquote]:text-xl [&_blockquote]:text-[var(--color-foreground)]/80 [&_blockquote]:my-6 [&_img]:w-32 [&_img]:h-32 [&_img]:object-cover [&_img]:rounded-sm [&_img]:border [&_img]:border-[var(--color-border)] [&_img]:my-6 [&_img]:mx-auto [&_img]:block [&_img]:select-none">
       <Content />

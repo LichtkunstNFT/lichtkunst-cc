@@ -1,0 +1,32 @@
+---
+/** Kopf einer Werkseite: Serie, Titel, Untertitel, Datum und optional ein Zitat mit Quelle. */
+const { werk, datum } = Astro.props;
+---
+
+<header class="mb-10">
+  {werk.data.serie && (
+    <div class="text-xs tracking-[0.3em] uppercase text-[var(--color-accent)] mb-4">
+      {werk.data.serie}
+    </div>
+  )}
+
+  <h1 class="heading-display text-5xl md:text-6xl text-[var(--color-foreground)] tracking-[0.04em] mb-4 text-glow-amber">
+    {werk.data.titel}
+  </h1>
+
+  {werk.data.untertitel && (
+    <p class="heading-serif text-lg md:text-xl text-[var(--color-foreground)]/75 -mt-1 mb-5 leading-snug">
+      {werk.data.untertitel}
+    </p>
+  )}
+
+  <div class="text-sm text-[var(--color-muted-foreground)] uppercase tracking-widest">
+    {datum}
+  </div>
+  {werk.data.zitat && (
+    <figure class="kopf-zitat">
+      <blockquote>„{werk.data.zitat}“</blockquote>
+      {werk.data.zitat_quelle && <figcaption>{werk.data.zitat_quelle}</figcaption>}
+    </figure>
+  )}
+</header>
