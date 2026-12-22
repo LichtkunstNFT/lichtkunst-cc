@@ -9,6 +9,8 @@ const werke = defineCollection({
     untertitel: z.string().optional(),
     // eigener Seitentitel für Suchmaschinen; ohne Angabe wird er aus dem Titel gebildet
     seitentitel: z.string().optional(),
+    // weitere Namen des Werks; erzeugt strukturierte Daten (VisualArtwork) für Suchmaschinen
+    andere_namen: z.array(z.string()).optional(),
     // Zitat im Seitenkopf mit Quelle; mit Zitat steht der Titel über dem Bild
     zitat: z.string().optional(),
     zitat_quelle: z.string().optional(),

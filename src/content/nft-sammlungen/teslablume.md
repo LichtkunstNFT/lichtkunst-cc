@@ -1,9 +1,9 @@
 ---
-titel: Tesla Blume
+titel: Teslablume · Teslaflower
 plattform: Getgems
 url: https://getgems.io/teslaflower
 vorschaubild: /bilder/teslaflower/01-hero.jpg
-beschreibung_kurz: NFT-Kollektion zur Lichtinstallation im Hallescher Kunstverein — Teslacoil-Blitze in floraler Geometrie.
+beschreibung_kurz: NFT-Kollektion „Tesla Flower“ zur Lichtinstallation Teslablume / Teslaflower (2024), Blitze einer Teslaspule im leuchtenden Zehneck.
 tags:
   - nft
   - getgems

@@ -24,9 +24,25 @@ const datum = werk.data.datum.toLocaleDateString("de-DE", {
   month: "long",
   day: "numeric",
 });
+
+// Strukturierte Daten zum Werk, nur wenn weitere Namen angegeben sind
+const SITE = "https://lichtkunst.cc";
+const kunstwerk = werk.data.andere_namen && {
+  "@context": "https://schema.org",
+  "@type": "VisualArtwork",
+  name: werk.data.titel,
+  alternateName: werk.data.andere_namen,
+  artform: werk.data.serie,
+  dateCreated: String(werk.data.datum.getFullYear()),
+  description: werk.data.beschreibung_kurz,
+  url: `${SITE}/werke/${werk.id}/`,
+  image: werk.data.bild && SITE + werk.data.bild,
+  creator: { "@id": SITE + "/#person" },
+};
 ---
 
 <Layout title={werk.data.seitentitel ?? `${werk.data.titel}${werk.data.untertitel ? " – " + werk.data.untertitel : ""} – Lichtkunst`} description={werk.data.beschreibung_kurz} image={werk.data.bild} type="article">
+  {kunstwerk && <script is:inline type="application/ld+json" set:html={JSON.stringify(kunstwerk)} />}
   <article class={`max-w-3xl mx-auto px-6 ${werk.data.raumbild ? "pb-16" : "py-16"} ${werk.data.tags?.includes("schiefer") ? "material-schiefer" : ""} ${werk.id === "2023-gegen-die-schwerkraft" ? "werk-gesperrt" : ""}`}>
     {werk.data.raumbild && <RaumKopf werk={werk} />}
     {werk.data.zitat && !werk.data.raumbild && <Kopf werk={werk} datum={datum} />}

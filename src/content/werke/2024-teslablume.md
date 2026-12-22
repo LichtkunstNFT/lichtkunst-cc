@@ -1,13 +1,18 @@
 ---
 titel: Teslablume · Teslaflower
 untertitel: Eine Blume aus Blitz, Klang und Licht
-seitentitel: "Teslablume (Tesla Flower) – Lichtinstallation mit Teslaspule | Istvan Seidel"
+seitentitel: "Teslablume / Teslaflower – Lichtkunst von Istvan Seidel"
+andere_namen:
+  - Teslablume
+  - Teslaflower
+  - Tesla Blume
+  - Tesla Flower
 datum: 2024-10-01
 bild: /bilder/teslaflower/01-hero.jpg
 raumbild: /bilder/teslaflower/teslablume-regenbogen-blitz.jpg
 bild_alt: "Teslablume / Teslaflower: weißer Blitz auf dunkler Scheibe, am Rand Licht in Regenbogenfarben"
 serie: Lichtinstallation
-beschreibung_kurz: "Teslablume, englisch Tesla Flower: Eine Teslaspule zeichnet Blitze auf schwarzes Vinyl, und ein Lichtkranz im Zehneck antwortet auf ihren Klang. Lichtinstallation, 2024."
+beschreibung_kurz: "Teslablume / Teslaflower (Tesla Flower): Eine Teslaspule zeichnet Blitze auf schwarzes Vinyl, ein Lichtkranz antwortet auf ihren Klang. Lichtinstallation, 2024."
 zitat: "Von allen Formen der alles durchdringenden Energie der Natur, die, immer wechselnd und immer in Bewegung, wie eine Seele das träge Universum belebt, sind die der Elektrizität und des Magnetismus vielleicht die faszinierendsten."
 zitat_quelle: "Nikola Tesla, „What Is Electricity?“, 18. Juli 1891 (eigene Übersetzung)"
 getgems_url: https://getgems.io/teslaflower
