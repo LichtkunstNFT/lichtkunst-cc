@@ -65,7 +65,7 @@ und an Platons Körper; auch das Zehneck ist ein verdoppeltes Fünfeck. Und ich
 denke an Marcel Duchamp, der in den Notizen zu seinem *Großen Glas* über die vierte
 Dimension nachdachte und dem Zufall einen Platz im Werk gab.
 
-<section class="farbraum rechts" style="--licht: oklch(0.38 0.20 268 / 0.6)"><div class="farbraum-innen"><img class="ganz" src="/bilder/teslaflower/teslablume-ausstellung-kuenstlerhaus-188.jpg" alt="Istvan Seidel, von hinten gesehen, erklärt die blau leuchtende Teslablume in der Ausstellung im Künstlerhaus 188 in Halle" loading="lazy" /><div><p class="farbraum-satz">Einmal gezeigt, zwei Wochen lang.</p><p class="farbraum-text">2024 im Künstlerhaus 188 in Halle (Saale), in der Ausstellung „komm raus zum Spielen“ des Halleschen Kunstvereins. Hier erkläre ich das Werk bei der Vernissage. Man sieht, wie klein die Blume ist und wie weit ihr Licht reicht: Sie taucht den ganzen Raum in Blau.</p></div></div></section>
+<section class="farbraum rechts" style="--licht: oklch(0.38 0.20 268 / 0.6)"><div class="farbraum-innen"><img class="ganz" src="/bilder/teslaflower/teslablume-ausstellung-kuenstlerhaus-188.jpg" alt="Istvan Seidel, von hinten gesehen, erklärt die blau leuchtende Teslablume in der Ausstellung im Künstlerhaus 188 in Halle" loading="lazy" /><div><p class="farbraum-satz">Einmal gezeigt, neun Tage lang.</p><p class="farbraum-text">Vom 7. bis 15. Dezember 2024 im Künstlerhaus 188 in Halle (Saale), in der Ausstellung „komm raus zum Spielen“ des Halleschen Kunstvereins. Hier erkläre ich das Werk bei der Vernissage. Man sieht, wie klein die Blume ist und wie weit ihr Licht reicht: Sie taucht den ganzen Raum in Blau.</p></div></div></section>
 
 ## Nebenwege
 
@@ -95,7 +95,7 @@ Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2023-gegen-die-schwerkraft|Gegen 
 
 <section lang="en">
 <h2>Tesla Flower: in English</h2>
-<p><strong>Teslaflower</strong> (German: <em>Teslablume</em>) is a light installation by Istvan Seidel, a light artist based in Halle, Germany. The tip of a Tesla coil rises through a stack of black vinyl records and draws lightning across their surface. Each discharge makes a sound; a microphone picks it up and turns it into colour in the ring of light behind the disc. The frame is a wire decagon, once a fruit basket from an antique shop. No two flashes are ever the same. The object measures 43 cm in diameter and 23 cm in depth, hangs on a single nail, needs two power sockets and can be controlled by a phone app. The work was shown once, for two weeks in 2024, at Künstlerhaus 188 in Halle.</p>
+<p><strong>Teslaflower</strong> (German: <em>Teslablume</em>) is a light installation by Istvan Seidel, a light artist based in Halle, Germany. The tip of a Tesla coil rises through a stack of black vinyl records and draws lightning across their surface. Each discharge makes a sound; a microphone picks it up and turns it into colour in the ring of light behind the disc. The frame is a wire decagon, once a fruit basket from an antique shop. No two flashes are ever the same. The object measures 43 cm in diameter and 23 cm in depth, hangs on a single nail, needs two power sockets and can be controlled by a phone app. The work was shown once, from 7 to 15 December 2024, at Künstlerhaus 188 in Halle.</p>
 </section>
 
 ## Daten
@@ -107,7 +107,7 @@ Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2023-gegen-die-schwerkraft|Gegen 
 - **Strom:** zwei Steckdosen, eine für die Teslaspule, eine für den LED-Streifen
 - **Steuerung:** per Handy-App, für Lichtstimmungen und Musik
 - **Hängung:** an der Wand, ein einfacher Nagel genügt
-- **Ausstellung:** „komm raus zum Spielen“, Hallescher Kunstverein, Künstlerhaus 188, Halle (Saale), 2024
+- **Ausstellung:** „komm raus zum Spielen“, Hallescher Kunstverein, Künstlerhaus 188, Halle (Saale), 7. bis 15. Dezember 2024
 - **NFT-Kollektion:** [Tesla Flower auf Getgems](https://getgems.io/teslaflower)
 
 <p class="bildnachweis"><strong>Bildnachweis:</strong> Mehrfachbelichtungen: Dr. Angela Dolgner. Ausstellungsansicht: Foto privat. Beide mit schriftlicher Genehmigung. Alle übrigen Fotos: Istvan Seidel. Die Bilder sind urheberrechtlich geschützt; jede weitere Verwendung nur mit Zustimmung.</p>
