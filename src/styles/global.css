@@ -704,3 +704,17 @@ main:has(.farbraum, .raumkopf) { overflow-x: clip; }
   -webkit-mask-composite: source-in; mask-composite: intersect;
 }
 .raumkopf h1 span { display: block; }
+
+/* ─── Lichtei (2026-12-30) ───
+ * Die Eiform bleibt ganz: nicht quadratisch geschnitten, schwarzer Fotogrund
+ * geht durch „screen“ im Farbraum auf, die Kanten laufen aus. */
+.werk-text .farbraum.ei img {
+  aspect-ratio: auto; object-fit: contain; max-width: 24rem; mix-blend-mode: screen;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent), linear-gradient(transparent, #000 5%, #000 95%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent), linear-gradient(transparent, #000 5%, #000 95%, transparent);
+  -webkit-mask-composite: source-in; mask-composite: intersect;
+}
+/* Kurze Filme: starten erst auf Klick */
+.werk-text .galerie video { display: block; width: 100%; height: auto; aspect-ratio: 3 / 4; background: #000; border: 1px solid var(--color-border); border-radius: 0.125rem; }
+.werk-text .filmhinweis { font-size: 0.85rem; text-align: center; margin-top: -1.25rem; }
+@media (max-width: 639px) { .werk-text .galerie.filme { grid-template-columns: 1fr; max-width: 18rem; margin-left: auto; margin-right: auto; } }

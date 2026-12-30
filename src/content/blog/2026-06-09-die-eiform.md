@@ -167,7 +167,7 @@ Farbexplosion Platz hat. Das Meer als Anfang, die Asche als Ende.
 
 Und dann wird das Ei lebendig. Im **Lichtei** ist die Farbexplosion nicht mehr
 gemalt — sie geschieht, während man davorsteht. Mit der Beleuchtung wechselt das
-Ei seine Stimmung, aus dem dunklen Zentrum strahlen die konzentrischen Ringe
+Ei seine Stimmung, aus dem dunklen Zentrum windet sich eine Lichtspirale
 nach außen: der Ursprung, der sich fortwährend entfaltet. Ein Ei, das den Kosmos
 nicht *zeigt*, sondern ihn *erzeugt*. **Gefäß des Lichtes**, hier buchstäblich:
 eine Hülle, in der das Licht selbst wohnt.
@@ -176,7 +176,7 @@ eine Hülle, in der das Licht selbst wohnt.
 
 <figure>
   <div class="ei-reihe" style="--n:13; --b:660px; --g:0.3rem;">
-    <img src="/bilder/lichtei/05-asymmetrie.jpg" class="ei-leuchtet" alt="Lichtei, Asymmetrie der Ringe." />
+    <img src="/bilder/lichtei/05-asymmetrie.jpg" class="ei-leuchtet" alt="Lichtei, Asymmetrie der Spirale." />
     <img src="/bilder/lichtei/06-im-detail.jpg" class="ei-leuchtet" alt="Lichtei im Detail." />
     <span class="leer"></span>
     <span class="leer"></span>
