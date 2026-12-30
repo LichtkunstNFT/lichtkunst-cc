@@ -14,7 +14,7 @@ const { werk } = Astro.props;
       )}
       <h1 class="heading-display text-glow-amber" aria-label={werk.data.titel}>{werk.data.titel.split(" · ").map((t) => <span>{t} </span>)}</h1>
       <p class="raumkopf-unter">{werk.data.untertitel}</p>
-      <p class="raumkopf-daten">{werk.data.serie} · {werk.data.datum.getFullYear()}</p>
+      <p class="raumkopf-daten">{werk.data.serie} · {werk.data.zeitraum ?? werk.data.datum.getFullYear()}</p>
     </div>
     <img src={werk.data.raumbild} alt={werk.data.bild_alt ?? werk.data.titel} draggable="false" />
   </div>

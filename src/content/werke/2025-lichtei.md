@@ -55,7 +55,7 @@ Aktion: „Das Schweigen von Marcel Duchamp wird überbewertet“. Irgendwo dazw
 liegt die Wahrheit, wie zwischen Licht und Finsternis, kalt und warm, groß und
 klein, oben und unten.
 
-<section class="farbraum ei rechts" style="--licht: oklch(0.42 0.08 210 / 0.6)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-entstehung-holzfiguren.jpg" alt="Lichtei im Bau: Schatten geschnitzter Holzfiguren auf Transparentpapier über der Lichtspirale" loading="lazy" /><div><p class="farbraum-satz">Sie sind die Schauspieler in einem Theaterstück.</p><p class="farbraum-text">Zwischen den Windungen der Spirale stehen geschnitzte Holzfiguren aus meiner Arbeit „Die Lichtsucher“. Darüber liegen zwei Bögen Transparentpapier, auf denen sich ihre Schatten abzeichnen. Durch den offenen Streifen sieht man noch die Lichtschlange.</p></div></div></section>
+<section class="farbraum ei rechts" style="--licht: oklch(0.42 0.08 210 / 0.6)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-entstehung-holzfiguren.jpg" alt="Lichtei im Bau: Schatten geschnitzter Holzfiguren auf Transparentpapier über der Lichtspirale" loading="lazy" /><div><p class="farbraum-satz">Sie sind die Schauspieler in einem Theaterstück.</p><p class="farbraum-text">Zwischen den Windungen der Spirale stehen geschnitzte Holzfiguren aus meiner Arbeit „<a href="/werke/2023-lichtsucher">Die Lichtsucher</a>“. Darüber liegen zwei Bögen Transparentpapier, auf denen sich ihre Schatten abzeichnen. Durch den offenen Streifen sieht man noch die Lichtschlange.</p></div></div></section>
 
 ### Farbversuche
 

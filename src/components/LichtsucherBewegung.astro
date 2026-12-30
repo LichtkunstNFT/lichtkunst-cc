@@ -1,0 +1,76 @@
+---
+/** Bewegung auf der Lichtsucher-Seite (2026-12-30).
+ *  1. Kopf: Das Bild liegt im Dunkeln. Ein Suchlicht geht beim Laden einmal darüber
+ *     (unter 5 s) und folgt danach Zeiger oder Finger; ein Knopf macht alles hell.
+ *  2. Farbräume: Das Licht geht an, wenn der Abschnitt ins Bild kommt.
+ *  Bei „Bewegung reduzieren“ und ohne JavaScript ist alles sofort ganz zu sehen. */
+---
+
+<script>
+  const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const bild = document.querySelector<HTMLImageElement>(".raumkopf-innen > img");
+  const text = document.querySelector(".raumkopf-text");
+
+  if (!ruhig && bild && text) {
+    const feld = document.createElement("div");
+    feld.className = "suchlicht";
+    bild.before(feld);
+    bild.classList.add("dunkel");
+    const kegel = document.createElement("div");
+    kegel.className = "kegel";
+    const kopie = bild.cloneNode() as HTMLImageElement;
+    kopie.classList.remove("dunkel");
+    kopie.alt = "";
+    kegel.append(kopie);
+    feld.append(bild, kegel);
+
+    const setze = (x: number, y: number) => { feld.style.setProperty("--x", `${x}%`); feld.style.setProperty("--y", `${y}%`); };
+    let selbst = false;
+    const folge = (e: PointerEvent) => {
+      selbst = true;
+      const f = feld.getBoundingClientRect();
+      setze(((e.clientX - f.left) / f.width) * 100, ((e.clientY - f.top) / f.height) * 100);
+    };
+    feld.addEventListener("pointermove", folge);
+    feld.addEventListener("pointerdown", folge);
+
+    // Ein Gang über das Bild: links zu den roten Figuren, dann in die Mitte
+    const weg = [[8, 70], [22, 45], [50, 30], [78, 62], [57, 42]];
+    const dauer = 4600;
+    let start = 0;
+    const gang = (jetzt: number) => {
+      if (selbst) return;
+      start ||= jetzt;
+      const t = Math.min((jetzt - start) / dauer, 1) * (weg.length - 1);
+      const i = Math.min(Math.floor(t), weg.length - 2);
+      const s = (1 - Math.cos((t - i) * Math.PI)) / 2;
+      setze(weg[i][0] + (weg[i + 1][0] - weg[i][0]) * s, weg[i][1] + (weg[i + 1][1] - weg[i][1]) * s);
+      if (t < weg.length - 1) requestAnimationFrame(gang);
+    };
+    requestAnimationFrame(gang);
+
+    const hinweis = document.createElement("p");
+    hinweis.className = "suchhinweis";
+    hinweis.textContent = matchMedia("(hover: hover)").matches ? "Such mit: Beweg den Zeiger über das Bild." : "Such mit: Tippe in das Bild.";
+    const knopf = document.createElement("button");
+    knopf.type = "button";
+    knopf.className = "ei-schalter";
+    knopf.textContent = "Alles beleuchten";
+    knopf.setAttribute("aria-pressed", "false");
+    knopf.addEventListener("click", () => {
+      const hell = feld.classList.toggle("hell");
+      knopf.textContent = hell ? "Weiter suchen" : "Alles beleuchten";
+      knopf.setAttribute("aria-pressed", String(hell));
+    });
+    text.append(hinweis, knopf);
+  }
+
+  if (!ruhig && "IntersectionObserver" in window) {
+    const lichtAn = new IntersectionObserver((treffer) => {
+      for (const t of treffer) if (t.isIntersecting) { t.target.classList.remove("licht-aus"); lichtAn.unobserve(t.target); }
+    }, { threshold: 0.3 });
+    document.querySelectorAll(".farbraum.ei").forEach((raum) => {
+      if (raum.getBoundingClientRect().top > innerHeight * 0.8) { raum.classList.add("licht-aus"); lichtAn.observe(raum); }
+    });
+  }
+</script>

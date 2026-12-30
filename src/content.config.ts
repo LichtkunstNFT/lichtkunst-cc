@@ -21,6 +21,8 @@ const werke = defineCollection({
     // Bildbeschreibung des Kopfbildes; ohne Angabe der Titel
     bild_alt: z.string().optional(),
     datum: z.coerce.date(),
+    // Zeitraum im Seitenkopf statt des Jahres, für Werke über mehrere Jahre
+    zeitraum: z.string().optional(),
     bild: z.string().optional(),
     serie: z.string().optional(),
     beschreibung_kurz: z.string().optional(),

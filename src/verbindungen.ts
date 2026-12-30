@@ -10,6 +10,7 @@ export const WERK_ZU_WERK: Record<string, string> = {
   "2026-cosmic-eggs": "2025-lichtei",
   "2025-lichtei": "2026-cosmic-eggs",
   "2024-teslablume": "2025-lichtei",
+  "2023-lichtsucher": "2025-lichtei",
   "2014-erscheinung": "2019-blue-fluid",
   "2019-schwarz-rot-gold": "2026-cosmic-eggs",
   "2009-die-kunst-der-liebe": "2019-schwarz-rot-gold",
@@ -19,6 +20,7 @@ export const WERK_ZU_WERK: Record<string, string> = {
 export const JOURNAL_ZU_WERK: Record<string, string | string[]> = {
   "2026-cosmic-eggs": ["2026-10-03-die-lampe-die-man-nicht-sieht", "2026-06-09-die-eiform"],
   "2025-lichtei": "2026-06-09-die-eiform",
+  "2023-lichtsucher": "2026-06-09-die-eiform",
   "2019-black-planet": "2026-06-10-runde-welten",
   "2019-black-planet-2": "2026-06-10-runde-welten",
   "2019-blue-fluid": "2026-06-10-runde-welten",
