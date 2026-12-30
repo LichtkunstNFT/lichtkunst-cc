@@ -35,6 +35,9 @@ Walter Russell schreibt in *Geheimnis des Lichts*, alle Materie sei letzten Ende
 gebündeltes Licht. Wenn er recht hat, suchen die Figuren etwas, woraus sie selbst
 bestehen.
 
+Sie sind ausgehöhlt und hauchdünn: auf der einen Seite gewölbt, auf der anderen
+hohl. Dieser Hohlraum ist das Gefäß, das sie dem Licht anbieten.
+
 <p class="nft-hinweis"><span class="hex" aria-hidden="true"></span>28 Aufnahmen der Lichtsucher gibt es als NFT, jede nur einmal. <a href="https://getgems.io/collection/EQA1W-YI6IGmi_94KoIgwgD79i_bhz0Uot-Z1y5W8fBGuIAz" target="_blank" rel="noopener">Zur Sammlung auf Getgems <span class="pfeil-zeig" aria-hidden="true">→</span></a></p>
 
 <p class="kreislauf">Das Wunderbare sind die Zufälle, die man gar nicht erwartet hat.</p>
@@ -107,9 +110,17 @@ Asche kommt in den Lehm. So baut die Suche an dem Haus mit, in dem sie begann.
 
 „Denn wahrhaftig steckt die Kunst in der Natur, wer sie heraus kann reißen, der hat
 sie“, schreibt Albrecht Dürer. Ich spalte das Holz vom Kern ab und höhle es aus, bis
-die Figuren federleicht sind, fast Schatten ihrer selbst. Die Innenseite wird
-strahlend weiß, die Außenseite tiefschwarz, mit ganz besonderen Farben. Vielleicht
-steckt das Licht ja nicht im Holz. Also nehme ich immer mehr davon weg.
+die Figuren federleicht sind, fast Schatten ihrer selbst.
+
+Selbst geschnitzte Figuren gab es bei mir auch anderswo, 2015 am Schalendom in Halle
+und 2019 in [[2019-schwarz-rot-gold|Schwarz-Rot-Gold]]. Sie sind voll und rund und
+sehen von allen Seiten gleich aus. Die Lichtsucher haben zwei Seiten, eine volle und
+eine hohle. Die eine bekommt das tiefste Schwarz, das ich finden konnte, die andere
+das hellste Weiß. Aus diesem Gegensatz ist das Projekt eigentlich entstanden.
+
+<p class="kreislauf">Der Hohlraum ist das Gefäß des Lichts.</p>
+
+Darin versuchen die Figuren, das Licht einzufangen.
 
 <div class="uebersicht">
 <figure><img src="/bilder/lichtsucher/lichtsucher-messgeraet-goldener-schnitt.jpg" alt="Selbst gebautes Messgerät aus Holzleisten für den goldenen Schnitt" loading="lazy" /><figcaption>Selbst gebaut: Das Gerät zeigt an jeder Figur den goldenen Schnitt</figcaption></figure>
@@ -165,9 +176,9 @@ Sechs Paare, elf bis dreizehn Zentimeter hoch, mit einem ganz besonderen Gold be
 Gold kommt dem, was ich suche, am nächsten: ein Licht, das man anfassen kann. Und
 doch ist es nur sein Schein.
 
-<section class="farbraum ei rechts" style="--licht: oklch(0.40 0.01 90 / 0.5)"><div class="farbraum-innen"><img src="/bilder/lichtsucher/lichtsucher-zuneigung-1.jpg" alt="Zwei schwarze Figuren eng beieinander vor einem großen, weiß leuchtenden Ei" loading="lazy" /><div><p class="farbraum-satz">Hinter ihnen leuchtet ein Ei.</p><p class="farbraum-text">Dieselben Figuren, die im Ring weiß strahlen, von ihrer schwarzen Seite gesehen. Zwei rücken zusammen, und hinter ihnen steht ein weißes Ei aus Licht.</p><p class="farbraum-text">Zwei Jahre später wurde aus dem Ei ein eigenes Werk, das <a href='/werke/2025-lichtei'>Lichtei</a>. Einige Lichtsucher sind dort eingezogen.</p><p class="farbraum-nft"><a href="https://getgems.io/collection/EQA1W-YI6IGmi_94KoIgwgD79i_bhz0Uot-Z1y5W8fBGuIAz/EQDAg3vkmDk2JCJh_RfiYfNZew1T94-q7pYUk5PW3gyLL4fA" target="_blank" rel="noopener">Als NFT: #27, Affection</a></p></div></div></section>
+<section class="farbraum ei rechts" style="--licht: oklch(0.40 0.01 90 / 0.5)"><div class="farbraum-innen"><img src="/bilder/lichtsucher/lichtsucher-zuneigung-1.jpg" alt="Zwei schwarze Figuren eng beieinander vor einem großen, weiß leuchtenden Ei" loading="lazy" /><div><p class="farbraum-satz">Hinter ihnen leuchtet ein Ei.</p><p class="farbraum-text">Dieselben Figuren, die im Ring weiß strahlen, von ihrer schwarzen Seite gesehen. Zwei rücken zusammen, und hinter ihnen steht ein weißes Ei aus Licht.</p><p class="farbraum-text">Die <a href='/blog/2026-06-09-die-eiform'>Eiform</a> zieht sich seit Jahren wie ein roter Faden durch mein Werk. Auch das Ei ist ein Gefäß. Im <a href='/werke/2025-lichtei'>Lichtei</a> sind später einige Lichtsucher eingezogen.</p><p class="farbraum-nft"><a href="https://getgems.io/collection/EQA1W-YI6IGmi_94KoIgwgD79i_bhz0Uot-Z1y5W8fBGuIAz/EQDAg3vkmDk2JCJh_RfiYfNZew1T94-q7pYUk5PW3gyLL4fA" target="_blank" rel="noopener">Als NFT: #27, Affection</a></p></div></div></section>
 
-<p class="station">Moritzburg Halle · Die zweite Präsentation</p>
+<p class="station">2023 · Lichtkunstschau, Moritzburg Halle</p>
 
 <section class="farbraum ei" style="--licht: oklch(0.42 0.12 40 / 0.5)"><div class="farbraum-innen"><img src="/bilder/lichtsucher/lichtsucher-moritzburg.jpg" alt="Zweite Präsentation in der Moritzburg Halle: rot-goldene Figuren links, schwarze und weiße Figuren rechts auf leuchtenden Scheiben" loading="lazy" /><div><p class="farbraum-satz">Aus zwei kleinen Kästen ist eine Stadt geworden.</p><p class="farbraum-text">Rot und Gold auf der einen Scheibe, Schwarz und Weiß auf der anderen, 34 Zentimeter im Durchmesser. Glas und Licht verdoppeln die Gestalten, bis man nicht mehr weiß, wer da steht und wer sich nur spiegelt.</p><p class="farbraum-text">Alle sind wach. Alle suchen.</p></div></div></section>
 
@@ -195,7 +206,7 @@ kommen auf einen Ring vom selben Ast und bilden ein Ganzes.
 
 Man strebt nach Vollkommenheit und weiß, dass man sie nicht erreicht. Deshalb bleibt
 auch dieses Werk unvollendet. Was es gibt, sind die Funde am Weg: ein Riss, ein Rand,
-ein Ei, mit dem niemand gerechnet hat.
+ein Hohlraum, in den ein wenig Licht passt.
 
 <p class="kreislauf">Die Lichtsucher suchen weiter.</p>
 
@@ -203,7 +214,7 @@ Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2019-schwarz-rot-gold|Schwarz-Rot
 
 <section lang="en">
 <h2>Die Lichtsucher: in English</h2>
-<p><strong>Die Lichtsucher</strong> (<em>The Light Seekers</em>) is an ongoing light installation by Istvan Seidel, a light artist based in Halle, Germany. It began in 2018 as a search for something tangible that could stand for light. The hand-carved figures of maple, birch and black locust, up to 25 cm tall and sometimes paper-thin, are what this search leaves behind. Painted in deep black, bright white and a special gold, they stand on illuminated discs 34 cm in diameter whose patterns are punched by hand. The work refers to Walter Russell’s idea that all matter is ultimately condensed light. It was shown twice at the Moritzburg in Halle and in the artist’s open studio. It remains unfinished: the figures have not found their light, they only sense it.</p>
+<p><strong>Die Lichtsucher</strong> (<em>The Light Seekers</em>) is an ongoing light installation by Istvan Seidel, a light artist based in Halle, Germany. It began in 2018 as a search for something tangible that could stand for light. The hand-carved figures of maple, birch and black locust, up to 25 cm tall and sometimes paper-thin, are what this search leaves behind. Each is hollowed out, full on one side and concave on the other: a vessel in which it tries to catch the light. Painted in deep black, bright white and a special gold, they stand on illuminated discs 34 cm in diameter whose patterns are punched by hand. The work refers to Walter Russell’s idea that all matter is ultimately condensed light. It was shown twice at the Moritzburg in Halle and in the artist’s open studio. It remains unfinished: the figures have not found their light, they only sense it.</p>
 </section>
 
 ## Daten
@@ -213,7 +224,7 @@ Verwandte Werke: [[2025-lichtei|Lichtei]] · [[2019-schwarz-rot-gold|Schwarz-Rot
 - **Material:** Ahorn, Birke, Robinie und Kirsche, von Hand geschnitzt; besondere Künstlerfarben in Schwarz, Weiß und Gold; LED
 - **Maße:** Figuren bis 25 cm hoch, Leuchtscheiben 34 cm Durchmesser, erste Kästen (2018) 23 × 23 cm
 - **Förderung:** „Kultur ans Netz“, Teil 3, Land Sachsen-Anhalt, 2023
-- **Gezeigt:** Moritzburg Halle (Saale), Dezember 2018 und eine zweite Präsentation mit Leuchtscheiben · Offene Ateliers im Lehmhaus, September 2021 · Offenes Atelier im Kellerraum, 16. und 17. September 2023
+- **Gezeigt:** Lichtkunstschau, Moritzburg Halle (Saale), 2018 und 2023 · Offene Ateliers im Lehmhaus, September 2021 · Offenes Atelier im Kellerraum, 16. und 17. September 2023
 - **Werktagebuch 2023:** [hexagonkaleidoskop.dblog.org](https://hexagonkaleidoskop.dblog.org/)
 - **NFT-Kollektion:** [The Light Seekers auf Getgems](https://getgems.io/collection/EQA1W-YI6IGmi_94KoIgwgD79i_bhz0Uot-Z1y5W8fBGuIAz), 28 Arbeiten
 
