@@ -31,6 +31,8 @@ Form des Menschen, und eiförmig breiten sich auch Licht und Leben aus. Hier geh
 es um Begegnung: nicht immer nur sich selbst wahrnehmen, sondern im Dialog den
 anderen.
 
+<p class="nft-hinweis"><span class="hex" aria-hidden="true"></span>Sieben Aufnahmen des Lichteis gibt es als NFT, jede nur einmal. Das Bild oben ist <a href="https://getgems.io/collection/EQBjS1PlPB2PBYZcm70gegjzaeE1vKbMv17s0G4ipAKJ3TBN/EQBOLmGe18-0iUEo3fMHule8gS09MO8I80hy564d6faZqTHZ" target="_blank" rel="noopener">Edition 7, Polarität</a>. <a href="https://getgems.io/collection/EQBjS1PlPB2PBYZcm70gegjzaeE1vKbMv17s0G4ipAKJ3TBN" target="_blank" rel="noopener">Zur Sammlung auf Getgems <span class="pfeil-zeig" aria-hidden="true">→</span></a></p>
+
 <p class="kreislauf">Stimmen, Musik und Klänge werden zu Farbe.</p>
 
 ## Entstehung
@@ -69,7 +71,7 @@ warten, nur die Beleuchtung wird noch geprobt.
 
 ## Das fertige Lichtei
 
-<section class="farbraum ei" style="--licht: oklch(0.42 0.02 90 / 0.55)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-weiss.jpg" alt="Das fertige Lichtei in Weiß: dunkle Spirale, Schatten von Holzfiguren, schwarze Mitte mit vier Strahlen" loading="lazy" /><div><p class="farbraum-satz">Jetzt leuchtet der Grund.</p><p class="farbraum-text">Im ersten Versuch lag eine helle Linie auf schwarzem Grund. Nun ist es umgekehrt: Die Spirale zieht als dunkle Linie durch das Licht. Links und rechts stehen die Schatten der Holzfiguren.</p><p class="farbraum-text">Die vier Strahlen sind Aussparungen im Papier: schmale Fenster, durch die man in das Innere des Eis blickt. Aufgenommen am Tag der Eröffnung.</p></div></div></section>
+<section class="farbraum ei" style="--licht: oklch(0.42 0.02 90 / 0.55)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-weiss.jpg" alt="Das fertige Lichtei in Weiß: dunkle Spirale, Schatten von Holzfiguren, schwarze Mitte mit vier Strahlen" loading="lazy" /><div><p class="farbraum-satz">Jetzt leuchtet der Grund.</p><p class="farbraum-text">Im ersten Versuch lag eine helle Linie auf schwarzem Grund. Nun ist es umgekehrt: Die Spirale zieht als dunkle Linie durch das Licht. Links und rechts stehen die Schatten der Holzfiguren.</p><p class="farbraum-text">Die vier Strahlen sind Aussparungen im Papier: schmale Fenster, durch die man in das Innere des Eis blickt. Aufgenommen am Tag der Eröffnung.</p><p class="farbraum-nft"><a href="https://getgems.io/collection/EQBjS1PlPB2PBYZcm70gegjzaeE1vKbMv17s0G4ipAKJ3TBN/EQAJbMF4BmrU4_TP7bzMeuSz1UXAkG4UyhCQBm3HWAi-xxvp" target="_blank" rel="noopener">Als NFT: Edition 4, Reine Form</a></p></div></div></section>
 <section class="farbraum ei rechts" style="--licht: oklch(0.40 0.18 300 / 0.55)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-mehrfarbig.jpg" alt="Das fertige Lichtei in Rot, Blau, Violett und Grün mit schwarzer Mitte" loading="lazy" /><div><p class="farbraum-satz">Seine Mitte schweigt.</p><p class="farbraum-text">Carlos Castaneda beschreibt den Menschen als leuchtendes Ei. Dieses hier leuchtet ringsum. Alles dreht sich um die Mitte, und was hinter ihr verschwindet, sieht man nicht mehr.</p><p class="farbraum-text">Wer durch die Strahlen hineinsieht, trifft wieder auf das Schwarz, mit dem alles begann. Ob das Schweigen der Mitte überbewertet wird, darf jeder selbst entscheiden.</p></div></div></section>
 
 ## Dialog
@@ -87,13 +89,13 @@ eigenes Dunkel in das Licht und bekommt dadurch einen Umriss. Man sieht ihn nur 
 den Rändern. Die Holzfiguren haben einen Mitspieler bekommen, größer als sie und
 lebendig. Noch ist er allein auf der Bühne: ein Monolog.
 
-<section class="farbraum ei" style="--licht: oklch(0.42 0.12 165 / 0.6)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-dialog-gruen.jpg" alt="Zwei Menschen im Profil stehen sich vor dem grün leuchtenden Lichtei gegenüber" loading="lazy" /><div><p class="farbraum-satz">Aus dem Monolog wird ein Dialog.</p><p class="farbraum-text">Zwei Profile, eins links, eins rechts, dazwischen das Ei. Zwischen zwei Menschen ist sonst nur Luft, hier ist es Licht. Wer so steht, sieht den anderen und nicht sich selbst.</p><p class="farbraum-text">Dazwischen irgendwo liegt die Wahrheit: zwischen links und rechts, hell und dunkel, du und ich.</p></div></div></section>
+<section class="farbraum ei" style="--licht: oklch(0.42 0.12 165 / 0.6)"><div class="farbraum-innen"><img src="/bilder/lichtei/lichtei-dialog-gruen.jpg" alt="Zwei Menschen im Profil stehen sich vor dem grün leuchtenden Lichtei gegenüber" loading="lazy" /><div><p class="farbraum-satz">Aus dem Monolog wird ein Dialog.</p><p class="farbraum-text">Zwei Profile, eins links, eins rechts, dazwischen das Ei. Zwischen zwei Menschen ist sonst nur Luft, hier ist es Licht. Wer so steht, sieht den anderen und nicht sich selbst.</p><p class="farbraum-text">Dazwischen irgendwo liegt die Wahrheit: zwischen links und rechts, hell und dunkel, du und ich.</p><p class="farbraum-nft"><a href="https://getgems.io/collection/EQBjS1PlPB2PBYZcm70gegjzaeE1vKbMv17s0G4ipAKJ3TBN/EQDcx_VknNC6s389NoDXxRGEBgxqevxNWPenOCOsjeACLNXs" target="_blank" rel="noopener">Als NFT: Edition 3, Frontale Mitte</a></p></div></div></section>
 
 ### Ganz nah
 
 <div class="uebersicht">
-<figure><img src="/bilder/lichtei/lichtei-nah-gruen.jpg" alt="Zwei Gesichter ganz nah vor dem Lichtei, grünes Licht" loading="lazy" /><figcaption>14:28:47 Uhr</figcaption></figure>
-<figure><img src="/bilder/lichtei/lichtei-nah-weiss.jpg" alt="Dieselben zwei Gesichter fünf Sekunden später, fast weißes Licht" loading="lazy" /><figcaption>14:28:52 Uhr</figcaption></figure>
+<figure><img src="/bilder/lichtei/lichtei-nah-gruen.jpg" alt="Zwei Gesichter ganz nah vor dem Lichtei, grünes Licht" loading="lazy" /><figcaption>14:28:47 Uhr · <a href="https://getgems.io/collection/EQBjS1PlPB2PBYZcm70gegjzaeE1vKbMv17s0G4ipAKJ3TBN/EQBv0mCYQtveMXHbZ3MbabnEK82aksJcpVbX7ZeUoW6N-kQN" target="_blank" rel="noopener">NFT Edition 6</a></figcaption></figure>
+<figure><img src="/bilder/lichtei/lichtei-nah-weiss.jpg" alt="Dieselben zwei Gesichter fünf Sekunden später, fast weißes Licht" loading="lazy" /><figcaption>14:28:52 Uhr · <a href="https://getgems.io/collection/EQBjS1PlPB2PBYZcm70gegjzaeE1vKbMv17s0G4ipAKJ3TBN/EQD71skmfSSzMzTEHwmUMEpYaZQI7qw6e_uOOdiN4E9U1HsD" target="_blank" rel="noopener">NFT Edition 2</a></figcaption></figure>
 </div>
 
 Zwischen den Aufnahmen liegen fünf Sekunden. Die beiden haben sich kaum bewegt, nur
@@ -110,7 +112,7 @@ miteinander teilen.
 <figure><video controls playsinline muted preload="none" poster="/bilder/lichtei/lichtei-film-3.jpg" aria-label="Film: Zwei Gesichter ganz nah, das Licht zeichnet ihnen farbige Ränder"><source src="/videos/lichtei-dialog-3.mp4" type="video/mp4" /></video></figure>
 </div>
 
-<p class="filmhinweis">Drei kurze Filme, dreifach verlangsamt, ohne Ton. Die Farben wechseln.</p>
+<p class="filmhinweis">Drei kurze Filme, dreifach verlangsamt, ohne Ton. Sie laufen einmal von selbst und lassen sich erneut starten.</p>
 
 Das Lichtei reagiert auf die Stimmen der beiden, auf Musik und andere Klänge. Das
 Gespräch selbst verändert die Farbe. Im dritten Film zeichnet das Licht den

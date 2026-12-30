@@ -1,0 +1,55 @@
+---
+/** Bewegung auf der Lichtei-Seite (2026-12-30).
+ *  1. Kopf: Das Ei durchläuft beim Laden einmal seine Farben (unter 5 s), danach per Knopf.
+ *  2. Farbräume: Das Licht geht an, wenn der Abschnitt ins Bild kommt.
+ *  3. Filme: laufen einmal nacheinander, sobald sie sichtbar sind.
+ *  Bei „Bewegung reduzieren“ bleibt alles still; ohne JavaScript ist alles sofort sichtbar. */
+---
+
+<script>
+  const ruhig = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  const kopf = document.querySelector<HTMLElement>(".raumkopf");
+  const text = kopf?.querySelector(".raumkopf-text");
+  if (kopf && text) {
+    let winkel = 0;
+    const knopf = document.createElement("button");
+    knopf.type = "button";
+    knopf.className = "ei-schalter";
+    knopf.textContent = "Farbe wechseln";
+    knopf.addEventListener("click", () => {
+      kopf.getAnimations().forEach((a) => a.cancel());
+      winkel += 75;
+      kopf.style.transition = ruhig ? "none" : "filter 1.8s ease-in-out";
+      kopf.style.filter = `hue-rotate(${winkel}deg)`;
+    });
+    text.append(knopf);
+    if (!ruhig) {
+      kopf.animate([{ filter: "hue-rotate(0deg)" }, { filter: "hue-rotate(360deg)" }], { duration: 4600, delay: 900, easing: "ease-in-out" });
+    }
+  }
+
+  if (!ruhig && "IntersectionObserver" in window) {
+    const lichtAn = new IntersectionObserver((treffer) => {
+      for (const t of treffer) if (t.isIntersecting) { t.target.classList.remove("licht-aus"); lichtAn.unobserve(t.target); }
+    }, { threshold: 0.3 });
+    document.querySelectorAll(".farbraum.ei").forEach((raum) => {
+      if (raum.getBoundingClientRect().top > innerHeight * 0.8) { raum.classList.add("licht-aus"); lichtAn.observe(raum); }
+    });
+
+    const reihe: HTMLVideoElement[] = [];
+    let laeuft = false;
+    const naechster = () => {
+      const film = reihe.shift();
+      laeuft = !!film;
+      if (!film) return;
+      film.addEventListener("ended", naechster, { once: true });
+      film.play().catch(naechster);
+    };
+    const filmAn = new IntersectionObserver((treffer) => {
+      for (const t of treffer) if (t.isIntersecting) { filmAn.unobserve(t.target); reihe.push(t.target as HTMLVideoElement); }
+      if (!laeuft) naechster();
+    }, { threshold: 0.6 });
+    document.querySelectorAll<HTMLVideoElement>(".galerie.filme video").forEach((film) => filmAn.observe(film));
+  }
+</script>

@@ -4,6 +4,7 @@ import Comments from "../../components/Comments.astro";
 import Kopf from "../../components/WerkKopf.astro";
 import RaumKopf from "../../components/RaumKopf.astro";
 import Weiter from "../../components/Weiter.astro";
+import LichteiBewegung from "../../components/LichteiBewegung.astro";
 import NewsletterForm from "../../components/NewsletterForm.astro";
 import { NEWSLETTER_NACH_TEXT } from "../../verbindungen";
 import { getCollection, render } from "astro:content";
@@ -116,6 +117,8 @@ const kunstwerk = werk.data.andere_namen && {
     )}
 
     {werk.id !== "2023-gegen-die-schwerkraft" && <Weiter art="werk" id={werk.id} />}
+
+    {werk.id === "2025-lichtei" && <LichteiBewegung />}
 
     {werk.data.kommentare && <Comments slug={werk.id} />}
 
