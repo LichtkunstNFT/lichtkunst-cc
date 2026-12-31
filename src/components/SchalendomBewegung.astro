@@ -1,0 +1,23 @@
+---
+/** Bewegung auf der Schalendom-Seite (2026-12-31).
+ *  1. Farbräume: Das Licht geht an, wenn der Abschnitt ins Bild kommt.
+ *  2. Film: läuft einmal, sobald er sichtbar ist.
+ *  Bei „Bewegung reduzieren“ bleibt alles still; ohne JavaScript ist alles sofort sichtbar. */
+---
+
+<script>
+  if (!matchMedia("(prefers-reduced-motion: reduce)").matches && "IntersectionObserver" in window) {
+    const einmal = (schwelle: number, tun: (el: Element) => void) => {
+      const o = new IntersectionObserver((treffer) => {
+        for (const t of treffer) if (t.isIntersecting) { o.unobserve(t.target); tun(t.target); }
+      }, { threshold: schwelle });
+      return o;
+    };
+    const licht = einmal(0.3, (el) => el.classList.remove("licht-aus"));
+    document.querySelectorAll(".farbraum.ei").forEach((raum) => {
+      if (raum.getBoundingClientRect().top > innerHeight * 0.8) { raum.classList.add("licht-aus"); licht.observe(raum); }
+    });
+    const film = einmal(0.6, (el) => { (el as HTMLVideoElement).play().catch(() => {}); });
+    document.querySelectorAll(".film-quer video").forEach((el) => film.observe(el));
+  }
+</script>

@@ -6,6 +6,7 @@ import RaumKopf from "../../components/RaumKopf.astro";
 import Weiter from "../../components/Weiter.astro";
 import LichteiBewegung from "../../components/LichteiBewegung.astro";
 import LichtsucherBewegung from "../../components/LichtsucherBewegung.astro";
+import SchalendomBewegung from "../../components/SchalendomBewegung.astro";
 import NewsletterForm from "../../components/NewsletterForm.astro";
 import { NEWSLETTER_NACH_TEXT } from "../../verbindungen";
 import { getCollection, render } from "astro:content";
@@ -68,6 +69,8 @@ const kunstwerk = werk.data.andere_namen && {
       <p class={`text-center text-[0.7rem] tracking-[0.25em] uppercase text-[var(--color-muted-foreground)]/70 mb-8 ${werk.data.raumbild ? "mt-8" : "-mt-6"}`}>
         Vorschau · Originale exklusiv als <a href="/nft/info" class="text-[var(--color-accent)] underline underline-offset-4">NFT</a>
       </p>
+    ) : werk.data.raumbild ? (
+      <div class="mt-8" />
     ) : (
       <p class="text-center text-[0.7rem] tracking-[0.25em] uppercase text-[var(--color-muted-foreground)]/70 mb-8 -mt-6">
         Ausstellungsfoto
@@ -121,6 +124,7 @@ const kunstwerk = werk.data.andere_namen && {
 
     {werk.id === "2025-lichtei" && <LichteiBewegung />}
     {werk.id === "2023-lichtsucher" && <LichtsucherBewegung />}
+    {werk.id === "2015-schalendom-performance" && <SchalendomBewegung />}
 
     {werk.data.kommentare && <Comments slug={werk.id} />}
 
